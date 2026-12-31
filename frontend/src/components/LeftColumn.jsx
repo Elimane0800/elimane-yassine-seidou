@@ -22,7 +22,7 @@ export default function LeftColumn({ language, setLanguage }) {
     { name: language === 'fr' ? 'Gestion de projet Agile (IMPACT)' : 'Agile Project Management (IMPACT)', cat: 'Gestion de projet' },
     { name: language === 'fr' ? 'Modélisation BPMN' : 'BPMN Modeling', cat: 'Processus métiers' },
     { name: 'Ontologies (OWL)', cat: 'Processus métiers' },
-    { name: language === 'fr' ? 'Robotique basée sur le Cloud (Pepper)' : 'Cloud-based Robotics (Pepper)', cat: 'Robotique' },
+    { name: language === 'fr' ? 'Robotique basée sur le Cloud (Pepper, SO-ARM100)' : 'Cloud-based Robotics (Pepper, SO-ARM100)', cat: 'Robotique' },
     { name: language === 'fr' ? 'Ollama & Optimisation de SLM' : 'Ollama & SLM Optimization', cat: 'Intelligence Artificielle' },
   ]
 
