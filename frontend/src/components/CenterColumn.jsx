@@ -121,7 +121,7 @@ export default function CenterColumn({ onNavigate, language = 'fr' }) {
         flexShrink: 0,
         marginTop: '10px'
       }}>
-        Elimane Y. SEIDOU
+        Elimane Yassine SEIDOU
       </div>
 
       {/* 3. TICKER */}

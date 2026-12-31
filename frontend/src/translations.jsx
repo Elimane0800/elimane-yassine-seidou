@@ -39,7 +39,7 @@ export const translations = {
       navCV: "📄 Voir mon CV",
     },
     footer: {
-      rights: "© 2026 Elimane Y. SEIDOU — Tous droits réservés",
+      rights: "© 2026 Elimane Yassine SEIDOU — Tous droits réservés",
       privacy: "Politique de confidentialité (RGPD)",
       legal: "Mentions légales"
     },
@@ -462,7 +462,7 @@ export const translations = {
       navCV: "📄 View my CV",
     },
     footer: {
-      rights: "© 2026 Elimane Y. SEIDOU — All rights reserved",
+      rights: "© 2026 Elimane Yassine SEIDOU — All rights reserved",
       privacy: "Privacy Policy (GDPR)",
       legal: "Legal Notice"
     },

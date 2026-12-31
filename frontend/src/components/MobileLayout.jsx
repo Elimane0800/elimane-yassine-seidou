@@ -66,7 +66,7 @@ export default function MobileLayout({ activeSection, onNavigate, renderContent,
             </div>
 
             <div style={{ fontFamily: 'var(--font-display)', fontSize: '32px', fontWeight: '900', color: '#000', textAlign: 'center', letterSpacing: '-1px', lineHeight: '1.1', marginTop: '15px' }}>
-              Elimane Y. SEIDOU
+              Elimane Yassine SEIDOU
             </div>
 
             <div style={{ width: '100%', overflow: 'hidden', padding: '12px 0', borderTop: '2px solid #000', borderBottom: '2px solid #000', margin: '20px 0', flexShrink: 0, WebkitMaskImage: 'linear-gradient(to right, transparent, black 15%, black 85%, transparent)' }}>

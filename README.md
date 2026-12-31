@@ -49,4 +49,4 @@ Chaque push sur la branche `main` déclenche le workflow `.github/workflows/depl
 
 [elimane.seidou@ip-paris.fr](mailto:elimane.seidou@ip-paris.fr)
 
-© 2026 Elimane Y. Seidou — Tous droits réservés.
+© 2026 Elimane Yassine Seidou — Tous droits réservés.
