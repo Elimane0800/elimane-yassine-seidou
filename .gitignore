@@ -1,0 +1,19 @@
+# Local secrets and installed dependencies
+.env
+.env.*
+!.env.example
+.DS_Store
+node_modules/
+dist/
+
+# Local archive of the former backend
+/backend/
+/docker-compose.yml
+
+# Original images and avatar prototype (published copies are in frontend/public)
+/*.png
+/avatar-tracker.html
+
+# Unused original photos, kept locally only
+/frontend/public/pic.jpeg
+/frontend/src/assets/Pic.png
