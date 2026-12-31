@@ -174,7 +174,7 @@ export const translations = {
         {
           title: 'BPACC: A Business Process Aware Architecture for Intent-Based Orchestration Across the Compute Continuum',
           authors: 'Elimane Yassine Seidou, Jeremy Mechouche, Walid Gaaloul',
-          venue: 'IEEE SSE 2026 (Rang B) — Sydney, Australia',
+          venue: 'IEEE SSE 2026 (Rang B) — Sydney, Australie',
           status: 'Publié',
           link: 'https://ieeexplore.ieee.org/abstract/document/11664959',
           description: "Une architecture traduisant automatiquement les intentions métiers (BPMN) en déploiements Cloud-Edge-IoT autonomes, tout en introduisant une garantie de conformité qui bloque par conception toute exécution invalide (ex: RGPD)",
@@ -183,7 +183,7 @@ export const translations = {
         {
           title: 'A Hybrid Approach for Intent-Driven Recommendation of CEI Orchestration Frameworks',
           authors: 'Chaimaa Zidane, Hayet Brabra, Imen Jerbi, Elimane Yassine Seidou, Ali Nour Eldin, Mohamed Sellami, Walid Gaaloul',
-          venue: 'IEEE CLOUD 2026 (Rang B) — Sydney, Australia',
+          venue: 'IEEE CLOUD 2026 (Rang B) — Sydney, Australie',
           status: 'Publié',
           link: 'https://ieeexplore.ieee.org/abstract/document/11662451',
           description: "Une approche hybride combinant LLM et Graphes de Connaissances (KG) pour la recommandation de frameworks d'orchestration dans le continuum Cloud-Edge-IoT, offrant une sélection transparente et justifiée selon les intentions de l'utilisateur.",
@@ -192,7 +192,7 @@ export const translations = {
         {
           title: 'ReGA: Zero-Overhead Graph Alignment for Structural Hallucination Detection Without Generation',
           authors: 'Valentin Noël, Elimane Yassine Seidou',
-          venue: 'WWW 2026/GLOW Workshop — Dubaï, UAE',
+          venue: 'WWW 2026/GLOW Workshop — Dubaï, Émirats arabes unis',
           status: 'Publié',
           link: 'https://doi.org/10.1145/3774905.3794657',
           description: "Un framework traitant la détection d'hallucinations comme un alignement sémantique et une vérification structurelle, offrant une vitesse 70 à 88 fois supérieure pour l'auto-raffinement en temps réel.",
