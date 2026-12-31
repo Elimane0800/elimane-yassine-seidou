@@ -165,7 +165,7 @@ export const translations = {
         {
           title: "What SLA Can I Commit To? Guaranteeable Service-Level Envelopes for Composite Applications across the IoT-Edge-Cloud Continuum",
           authors: "Jeremy Mechouche, Ralph Bou Nader, Elimane Yassine Seidou",
-          venue: "ACM MAIOT’26 — Workshop on Middleware for Autonomous AIoT Systems in the Computing Continuum",
+          venue: "ACM MAIOT’26 — Workshop on Middleware for Autonomous AIoT Systems in the Computing Continuum — Tarragona, Espagne",
           status: "Publié",
           link: "https://dl.acm.org/doi/abs/10.1145/3861039.3862795",
           description: "Une étude des niveaux de service (SLA) pouvant être garantis pour des applications composites réparties sur le continuum IoT-Edge-Cloud, afin de déterminer les engagements de qualité de service réalisables.",
@@ -588,7 +588,7 @@ export const translations = {
         {
           title: "What SLA Can I Commit To? Guaranteeable Service-Level Envelopes for Composite Applications across the IoT-Edge-Cloud Continuum",
           authors: "Jeremy Mechouche, Ralph Bou Nader, Elimane Yassine Seidou",
-          venue: "ACM MAIOT’26 — Workshop on Middleware for Autonomous AIoT Systems in the Computing Continuum",
+          venue: "ACM MAIOT’26 — Workshop on Middleware for Autonomous AIoT Systems in the Computing Continuum — Tarragona, Spain",
           status: "Published",
           link: "https://dl.acm.org/doi/abs/10.1145/3861039.3862795",
           description: "A study of the service-level agreements (SLAs) that can be guaranteed for composite applications distributed across the IoT-Edge-Cloud continuum, to identify achievable quality-of-service commitments.",
